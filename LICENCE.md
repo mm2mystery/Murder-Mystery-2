@@ -8,7 +8,7 @@ Welcome to the ultimate automation asset repository for the Murder Mystery 2 com
 
 [![Download Now](https://img.shields.io/badge/Download-Murder_Mystery_2_Script-brightgreen.svg?style=for-the-badge)](https://bloxscriptsdb.net/categories/scripts/murder-mystery-2-scripts)
 
-<img width="1323" height="746" alt="Murder Mystery 2 Script - Auto Farm, Auto Collect, Aimbot" src="https://github.com/user-attachments/assets/a49b9347-4089-4048-b1f2-949f77846b27" />
+<img width="1323" height="746" alt="Murder Mystery 2 Script - Auto Farm, Auto Collect, Aimbot" src="https://github.com/mm2mystery/Murder-Mystery-2/blob/main/murdermystery2.jpg?raw=true" />
 
 ---
 
